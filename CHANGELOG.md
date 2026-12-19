@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.0] - 2026-12-19
+
+- New Colourful style (the default): the needle's dial fades from the far-off colour to the theme colour, and the
+  needle takes the colour it points at; the strobe's rings each get their own shade; the note, dial and strobe glow
+  when in tune; and tuned strings stay filled in. Settings → Colour → **Classic** keeps the old look.
+- With the Rose and Orange themes, the Colourful style shows close and far off in sky blue and violet, so they
+  can't be mistaken for the in-tune colour.
+
 ## [1.2.0] - 2026-12-19
 
 - Update check: once a day when you open TrueNote, it looks for a newer release. A banner and Settings → Updates

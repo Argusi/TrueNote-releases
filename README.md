@@ -5,9 +5,9 @@
 A tuner for guitar, bass, ukulele, banjo, mandolin, violin, viola and cello on Android, written in Kotlin with Jetpack Compose.
 
 <p align="center">
-  <img src="docs/screenshots/tuner-needle.png" width="230" alt="Needle view: A2 is 19 cents sharp, 'Too high: tune down'">
-  <img src="docs/screenshots/tuner-in-tune.png" width="230" alt="Needle view in tune: the needle and note light up and IN TUNE shows">
-  <img src="docs/screenshots/tuner-strobe.png" width="230" alt="Strobe view in tune: the disc stands still">
+  <img src="docs/screenshots/tuner-needle.png" width="230" alt="Needle view: A2 is 19 cents sharp, the needle amber on a dial coloured from red to blue">
+  <img src="docs/screenshots/tuner-in-tune.png" width="230" alt="Needle view in tune: the needle and note glow blue, and the tuned E string is filled in">
+  <img src="docs/screenshots/tuner-strobe.png" width="230" alt="Strobe view in tune: teal-to-violet rings stand still inside a lit bezel">
 </p>
 
 ## Install
@@ -37,7 +37,12 @@ What's new in each version is in [CHANGELOG.md](CHANGELOG.md).
   one by one as you get close.
 - Pitch history: a graph of the last 6 seconds under the tuner, to see a note drift.
 - Colour themes: Green, Teal, Blue, Slate, Purple, Rose, Orange, or your wallpaper's colours on Android 12+. The theme
-  colour also means in tune: the needle and strobe stay grey until you're in tune, then light up in it.
+  colour also means in tune.
+- Two styles. **Colourful**: the dial fades from the far-off colour at its ends to the theme colour at the centre, and
+  the needle takes the colour it points at; the strobe's rings each get their own shade of the theme colour; the note,
+  dial and strobe glow when in tune; and tuned strings stay filled in. **Classic**: grey until you're in tune, then
+  the needle and strobe light up. With a warm theme colour (Rose, Orange), Colourful shows close and far off in sky
+  blue and violet instead of amber and red, so in tune always stands out.
 
 **Instruments and tunings**
 - Guitar: Standard, Drop D, Half-step down, DADGAD, Open G, Open D, Open E, Open C, Drop C, 7-string.
@@ -62,11 +67,12 @@ What's new in each version is in [CHANGELOG.md](CHANGELOG.md).
 3. Pluck one string and let it ring. TrueNote finds the nearest string of the current tuning and shows its note,
    the frequency in Hz and how far off it is in cents (¢).
 4. Follow the text under the needle: **Too low: tune up** or **Too high: tune down**. The text is amber when you're
-   close and red when you're far off.
+   close and red when you're far off (sky blue and violet with the Rose and Orange themes in the Colourful style).
 5. When the string is within ±3 cents, the note and needle light up in the theme colour and **IN TUNE** shows.
+   In the Colourful style they also glow.
 
 The row of circles at the bottom is the strings of the current tuning, lowest on the left. The string you're playing
-is filled in. With auto-advance on, a tuned string gets a ✓, the phone buzzes, the next string gets a ring, and
+is filled in. With auto-advance on, a tuned string gets a ✓ (and, in the Colourful style, stays filled in), the phone buzzes, the next string gets a ring, and
 **Next:** under the row names it. Play the strings in any order you like; the ring is only a guide.
 
 The line under the needle is the pitch history: flat means a steady note, a slope means it's drifting.
@@ -91,7 +97,7 @@ Tap **Settings** at the top right. Tap **‹ Back** or use the back gesture to r
 
 <p align="center">
   <img src="docs/screenshots/settings-1.png" width="230" alt="Settings: Display, Mode and Tuning sections">
-  <img src="docs/screenshots/settings-3.png" width="230" alt="Settings: Capo, Intonation, Reference pitch, Sensitivity and Colour">
+  <img src="docs/screenshots/settings-3.png" width="230" alt="Settings: Reference pitch, Sensitivity, Colour with the Colourful and Classic styles, and Updates">
   <img src="docs/screenshots/custom-tuning.png" width="230" alt="New guitar tuning dialog with a name field and a row per string">
 </p>
 
@@ -104,7 +110,7 @@ Tap **Settings** at the top right. Tap **‹ Back** or use the back gesture to r
 | **Intonation** | Opens the intonation check (see below). |
 | **Reference pitch** | A4 from 430 to 450 Hz. Leave it at 440 Hz unless you're playing with a piano or band tuned elsewhere. **Reset to 440 Hz** puts it back. |
 | **Sensitivity** | How quiet a sound TrueNote reacts to. See [If the tuner misbehaves](#if-the-tuner-misbehaves). |
-| **Colour** | The app's colour, which is also the in-tune colour. **Wallpaper** follows your wallpaper on Android 12+. |
+| **Colour** | The app's colour, which is also the in-tune colour. **Wallpaper** follows your wallpaper on Android 12+. **Colourful** or **Classic** picks the style (see [Features](#features)). |
 | **Updates** | Your version, **Check for updates**, and **Update to X** when a newer one is out. |
 
 ### Make a custom tuning
