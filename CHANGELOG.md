@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.2.0] - 2026-12-19
+
+- Update check: once a day when you open TrueNote, it looks for a newer release. A banner and Settings → Updates
+  offer **Update**, which downloads the new version in your browser to install over this one.
+
 ## [1.1.0] - 2026-12-19
 
 - Custom tunings: make, edit and delete your own, for any instrument, with 1 to 10 strings.

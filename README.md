@@ -16,7 +16,10 @@ A tuner for guitar, bass, ukulele, banjo, mandolin, violin, viola and cello on A
    `TrueNote-x.y.z-android.apk` and open it. Android asks you to allow installing apps from your browser.
 2. Open TrueNote and tap **Allow** for the microphone.
 
-To update, install the newer APK the same way. It goes over the old one and keeps your settings and tunings.
+When a new version is out (TrueNote checks once a day when you open it), a banner on the tuner says so. Tap
+**Update** and your browser downloads the new APK; open it to install it over the old one. Your settings and
+tunings stay. **Later** hides the banner until the next time you open TrueNote, and **Settings → Updates** has
+**Check for updates**. TrueNote uses the internet only for this check.
 What's new in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
@@ -102,6 +105,7 @@ Tap **Settings** at the top right. Tap **‹ Back** or use the back gesture to r
 | **Reference pitch** | A4 from 430 to 450 Hz. Leave it at 440 Hz unless you're playing with a piano or band tuned elsewhere. **Reset to 440 Hz** puts it back. |
 | **Sensitivity** | How quiet a sound TrueNote reacts to. See [If the tuner misbehaves](#if-the-tuner-misbehaves). |
 | **Colour** | The app's colour, which is also the in-tune colour. **Wallpaper** follows your wallpaper on Android 12+. |
+| **Updates** | Your version, **Check for updates**, and **Update to X** when a newer one is out. |
 
 ### Make a custom tuning
 
